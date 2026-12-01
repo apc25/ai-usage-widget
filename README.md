@@ -1,12 +1,12 @@
 # AI Usage Widget
 
-Claude와 ChatGPT 사용량을 Chrome을 열지 않고도 손쉽게 확인하려고 만든 Windows 11 작업표시줄 위젯.
+Claude, ChatGPT, Gemini 사용량을 Chrome을 열지 않고도 손쉽게 확인하려고 만든 Windows 11 작업표시줄 위젯.
 
 ![작업표시줄 왼쪽에 붙은 위젯](docs/images/widget-taskbar.png)
 
-<img src="docs/images/widget-closeup.png" alt="위젯 확대" width="480">
+<img src="docs/images/widget-closeup.png" alt="위젯 확대" width="600">
 
-화면의 숫자는 예시 값이다. 원은 왼쪽부터 Claude 5시간·7일·7일 model-scoped, ChatGPT 5시간·7일이다.
+화면의 숫자는 예시 값이다. 원은 왼쪽부터 Claude 5시간·7일·7일 model-scoped, ChatGPT 5시간·7일, Gemini 5시간·7일이다.
 
 ## 설치
 사용량은 Chrome 확장 [AI Usage Monitor](https://github.com/apc25/ai-usage-monitor)가 가져온다. 그래서 확장을 먼저 설치해야 한다.

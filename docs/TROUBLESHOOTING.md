@@ -3,7 +3,8 @@
 설치 방법은 [README](../README.md)를 본다. 이 문서는 표시·조작, 동작 방식, 설치 스크립트가 하는 일, 문제 해결을 모은다.
 
 ## 표시
-- Claude: 5h / 7d / 7d model-scoped(API가 주는 모델명) · ChatGPT: 5h / 7d
+- Claude: 5h / 7d / 7d model-scoped(API가 주는 모델명) · ChatGPT: 5h / 7d · Gemini: 5h / 7d
+- Gemini 값은 확장이 고른 Google 계정 기준이다. 계정이 여러 개면 확장 쪽 `config.local.js`에서 계정 번호를 정한다(AI Usage Monitor README 참고).
 - 원 안 숫자는 사용률(%). 색: 70% 미만 초록, 70~90% 노랑, 90% 이상 빨강
 - 마우스를 올리면 리셋까지 남은 시간과 마지막 갱신 시각이 뜬다
 - 마지막 갱신이 15분 넘게 지나면 흐리게 표시

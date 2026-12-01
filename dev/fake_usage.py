@@ -25,6 +25,10 @@ def main():
             "fiveHour": 8, "sevenDay": 55,
             "resets": {"fiveHour": now + 4 * HOUR + 30 * MIN, "sevenDay": now + 5 * DAY},
         },
+        "gemini": {
+            "fiveHour": 24, "sevenDay": 61,
+            "resets": {"fiveHour": now + 1 * HOUR + 35 * MIN, "sevenDay": now + 6 * DAY},
+        },
         "updatedAt": now - 20 * MIN if args.stale else now,
     }
     USAGE_FILE.parent.mkdir(parents=True, exist_ok=True)

@@ -30,6 +30,7 @@ DEFAULTS = {"transparency": 100, "size": "medium", "labels": True, "hidden": [],
 GROUPS = [
     ("claude", "Claude", "Claude", [("fiveHour", "5h"), ("sevenDay", "7d"), ("sevenDaySonnet", "Fable")]),
     ("chatgpt", "GPT", "ChatGPT", [("fiveHour", "5h"), ("sevenDay", "7d")]),
+    ("gemini", "Gemini", "Gemini", [("fiveHour", "5h"), ("sevenDay", "7d")]),
 ]
 ITEM_COUNT = sum(len(items) for *_, items in GROUPS)
 
