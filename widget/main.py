@@ -140,6 +140,10 @@ class UsageWidget(QWidget):
         elif tray != self.tray:
             QApplication.exit(RESTART_CODE)  # Explorer restarted and took our child window with it
             return
+        elif winapi.parent_of(int(self.winId())) != tray:
+            # Attaching right after Explorer starts can silently leave us parented to
+            # the desktop, which puts the widget at the top-left of the screen.
+            self.attach(tray)
         self.reload_usage()
         self.connected = winapi.host_connected()
         self.light = winapi.light_theme()
@@ -148,7 +152,7 @@ class UsageWidget(QWidget):
 
     def attach(self, tray):
         self.tray = tray
-        self.tray_window = QWindow.fromWinId(tray)
+        self.tray_window = QWindow.fromWinId(tray)  # a fresh wrapper, so Qt re-runs SetParent on re-attach
         self.winId()
         self.windowHandle().setParent(self.tray_window)
         self.place()

@@ -6,6 +6,9 @@ user32 = ctypes.windll.user32
 user32.FindWindowW.argtypes = [wintypes.LPCWSTR, wintypes.LPCWSTR]
 user32.FindWindowW.restype = wintypes.HWND
 user32.GetClientRect.argtypes = [wintypes.HWND, ctypes.POINTER(wintypes.RECT)]
+user32.GetAncestor.argtypes = [wintypes.HWND, wintypes.UINT]
+user32.GetAncestor.restype = wintypes.HWND
+GA_PARENT = 1
 
 kernel32 = ctypes.windll.kernel32
 kernel32.OpenEventW.argtypes = [wintypes.DWORD, wintypes.BOOL, wintypes.LPCWSTR]
@@ -20,6 +23,10 @@ REFRESH_EVENT = "Local\\AIUsageWidget.Refresh"  # created by host/host.py while 
 def taskbar():
     """Primary taskbar window handle, or None while Explorer is (re)starting."""
     return user32.FindWindowW("Shell_TrayWnd", None)
+
+
+def parent_of(hwnd):
+    return user32.GetAncestor(hwnd, GA_PARENT)
 
 
 def client_size(hwnd):
